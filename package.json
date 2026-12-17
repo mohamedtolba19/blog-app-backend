@@ -5,9 +5,11 @@
   "main": "src/main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start:dev": "cross-env NODE_ENV=DEV node --watch src/main.js" ,
-    "start:prod": "cross-env NODE_ENV=PROD node --watch src/main.js",
-    "start": "cross-env NODE_ENV=PROD node src/main.js"
+   "main": "src/index.js",
+"scripts": {
+  "start:dev": "cross-env NODE_ENV=DEV node --watch src/index.js",
+  "start:prod": "cross-env NODE_ENV=PROD node --watch src/index.js"
+}
   },
   "keywords": [],
   "author": "",
